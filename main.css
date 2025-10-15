@@ -1,0 +1,422 @@
+/* === BODY === */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #0d0d0d;
+  color: white;
+}
+
+/* === NAVIGATION BAR === */
+nav {
+  background-color: #1a1a1a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  border-bottom: 2px solid #ff7f11;
+  box-shadow: 0 0 10px #ff7f11;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav .logo {
+  color: #ff7f11;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  position: relative;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: color 0.3s ease;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0%;
+  height: 3px;
+  background-color: #ff7f11;
+  box-shadow: 0 0 8px #ff7f11, 0 0 15px #ff7f11;
+  transition: width 0.3s ease-in-out;
+  border-radius: 2px;
+}
+
+nav a:hover {
+  color: #ff7f11;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* === BURGER MENU === */
+.burger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.burger div {
+  width: 25px;
+  height: 3px;
+  background-color: #ff7f11;
+  transition: 0.3s;
+}
+
+/* === MAIN CONTENT === */
+.content {
+  padding: 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* === INTRO SECTION === */
+.intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row;
+  flex-wrap: wrap;
+  background-color: #141414;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 0 10px #ff7f11;
+  animation: fadeIn 1s ease-in;
+  text-align: left;
+  gap: 40px;
+}
+
+.intro-text {
+  flex: 1;
+  text-align: left;
+  min-width: 250px;
+}
+
+.intro-text h1 {
+  color: #ff7f11;
+  margin-bottom: 10px;
+}
+
+.profile {
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  min-width: 220px;
+}
+
+.profile img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 3px solid #ff7f11;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.profile img:hover {
+  transform: scale(1.05);
+}
+
+/* === SECTION STYLES === */
+section {
+  margin-top: 40px;
+}
+
+section h2 {
+  color: #ff7f11;
+  margin-bottom: 10px;
+}
+
+/* === RESUME BOX === */
+.resume-box {
+  background-color: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ff7f11;
+  margin-top: 20px;
+}
+
+/* === SKILLS === */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.skill {
+  background-color: #141414;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* === LINKS === */
+.links-list a {
+  color: #ff7f11;
+  text-decoration: none;
+  margin: 5px 0;
+  transition: color 0.3s;
+}
+
+.links-list a:hover {
+  color: #ffa733;
+}
+
+/* === LAB CONTAINER === */
+.lab-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.lab-slide {
+  display: none;
+  background-color: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ff7f11;
+  animation: fadeIn 0.8s ease;
+  text-align: center;
+}
+
+.lab-slide img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 2px solid #ff7f11;
+  margin: 0 auto 15px;
+  display: block;
+}
+
+/* === VIEW LAB BUTTON === */
+.lab-btn {
+  background-color: #ff7f11;
+  border: none;
+  color: black;
+  padding: 10px 18px;
+  margin-top: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px #ff7f11;
+}
+
+.lab-btn:hover {
+  background-color: #ffa733;
+  color: black;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ff7f11;
+}
+
+/* === CENTERED PREV/NEXT BUTTONS === */
+.lab-buttons {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.lab-buttons button {
+  background-color: #141414;
+  color: #ff7f11;
+  border: 2px solid #ff7f11;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: bold;
+}
+
+.lab-buttons button:hover {
+  background-color: #ff7f11;
+  color: black;
+  box-shadow: 0 0 10px #ff7f11;
+}
+
+/* === CONTACT BOX === */
+.contact-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background-color: #1a1a1a;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ff7f11;
+  margin-top: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.contact-box h3 {
+  color: #ff7f11;
+  margin-bottom: 15px;
+}
+
+.contact-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  width: 100%;
+}
+
+.contact-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #141414;
+  color: #ff7f11;
+  text-decoration: none;
+  padding: 12px 0;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.3s ease;
+  box-shadow: 0 0 8px #ff7f11;
+  width: 100%;
+}
+
+.contact-links a:hover {
+  background-color: #ff7f11;
+  color: black;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ff7f11;
+}
+
+.contact-links i {
+  margin-right: 10px;
+  font-size: 22px;
+}
+
+footer {
+  text-align: center;
+  margin-top: 20px;
+  color: #aaa;
+}
+
+/* === PROJECT CARD FIXES === */
+.project-card {
+  background-color: #1a1a1a;
+  border: 2px solid #ff7f11;
+  border-radius: 5px;
+  width: 85%;
+  padding: 20px;
+  box-shadow: 0 0 10px #ff7f11;
+  transition: 0.3s;
+  margin-bottom: 20px;
+}
+
+/* Fix images */
+.project-card img {
+  width: 80%;
+  height: auto;
+  border-radius: 5px;
+  border: 2px solid #ff7f11;
+  display: block;
+  margin: 0 auto;
+  object-fit: cover;
+}
+
+/* Prevent overlap on desktop view */
+@media (min-width: 769px) {
+  .project-card img {
+    max-width: 90%;
+  }
+}
+
+/* Make image full width on phones */
+@media (max-width: 768px) {
+  .project-card img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* === PROFILE ALIGNMENT FIX === */
+@media (max-width: 768px) {
+  .profile {
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+@media (min-width: 769px) {
+  .profile {
+    justify-content: flex-start;
+  }
+}
+
+/* === MOBILE VERSION === */
+@media (max-width: 768px) {
+  .intro {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .intro-text {
+    text-align: center;
+  }
+
+  .profile img {
+    width: 180px;
+    height: 180px;
+  }
+
+  .burger {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    z-index: 200;
+    cursor: pointer;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #1a1a1a;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    text-align: center;
+    padding: 10px 0;
+    box-shadow: 0 0 10px #ff7f11;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255, 127, 17, 0.2);
+  }
+}
+
+/* === TYPING TEXT === */
+.typing-text {
+  color: #fffb11;
+  animation: slideRight 0.5s ease-in-out;
+  margin-bottom: 10px;
+}

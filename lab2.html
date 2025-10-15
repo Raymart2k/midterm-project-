@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activity 3 - Lazapee</title>
+
+  <style>
+    body {
+      background-color: #f2f2f2;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+
+    /* === SIDE PANEL === */
+    aside {
+      width: 220px;
+      padding: 15px;
+      background-color: #ddd;
+      position: relative;
+    }
+
+    /* === BACK BUTTON === */
+    .back-button {
+      display: inline-block;
+      background: #ff7f11;
+      color: white;
+      text-decoration: none;
+      padding: 10px 15px;
+      border-radius: 6px;
+      font-weight: bold;
+      margin-bottom: 15px;
+      transition: background 0.3s;
+    }
+
+    .back-button:hover {
+      background: #e85e00;
+    }
+
+    main {
+      flex: 1;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1, h2 {
+      margin: 10px 0;
+    }
+
+    .product-img {
+      width: 80px;
+      height: 80px;
+      border: 1px solid black;
+      margin-right: 10px;
+    }
+
+    ul {
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    li {
+      margin: 15px 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .button {
+      background-color: lightgray;
+      color: black;
+      padding: 5px 10px;
+      border: 1px solid black;
+      margin-left: 10px;
+      text-decoration: none;
+    }
+
+    .section {
+      border: 2px solid black;
+      padding: 20px;
+      margin: 20px auto;
+      background-color: rgb(165, 175, 219);
+      width: 70%;
+    }
+
+    footer {
+      background-color: #111;
+      color: white;
+      padding: 10px;
+      text-align: center;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+
+  <aside>
+    <a href="main.html" class="back-button">← Back to Main</a>
+
+
+    <h2>Login</h2>
+    <input type="text" placeholder="Username"><br><br> 
+    <input type="password" placeholder="Password"><br><br> 
+    <button class="login-btn">Login</button>
+
+
+    <h2>Search</h2>
+    <input type="text" placeholder="Search products..."> 
+
+
+    <h2>Categories</h2>
+    <ul>
+      <li><a href="#">Clothes</a></li>
+      <li><a href="#">Shoes</a></li>
+      <li><a href="#">Accessories</a></li>
+      <li><a href="#">Sale</a></li>
+    </ul>
+  </aside>
+
+
+  <main>
+    <h1>Lazapee</h1>
+
+
+    <div class="section">
+      <h2>Products</h2>
+      <ul>
+        <li>
+          
+          <img src="t-shirt.jpg" class="product-img" alt="T-Shirt">
+          <p>T-Shirt - ₱150</p>
+          
+          <a href="#" class="button">Add to Cart</a>
+        </li>
+        <li>
+          <img src="jeans.jpg" class="product-img" alt="Jeans">
+          <p>Jeans - ₱300</p>
+          <a href="#" class="button">Add to Cart</a>
+        </li>
+        <li>
+          <img src="sneakers.jpg" class="product-img" alt="Sneakers">
+          <p>Sneakers - ₱600</p>
+          <a href="#" class="button">Add to Cart</a>
+        </li>
+        <li>
+          <img src="cap.jpg" class="product-img" alt="Cap">
+          <p>Cap - ₱160</p>
+          <a href="#" class="button">Add to Cart</a>
+        </li>
+      </ul>
+    </div>
+
+    <footer>
+      <p>© 2025 Lazapee</p>
+    </footer>
+  </main>
+
+</body>
+</html>

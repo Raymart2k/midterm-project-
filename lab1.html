@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Personal Introduction - Acosta</title>
+  
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; color: #333; line-height: 1.6; }
+
+    body {
+      background: linear-gradient(to right, #000, #fff);
+    }
+
+    .site-header {
+      background: url("sd.jpg") no-repeat center center/cover;
+      color: #fff;
+      padding: 20px;
+      position: relative;
+    }
+
+    /* Back button inside header */
+    .back-button {
+      position: absolute;
+      left: 20px;
+      top: 20px;
+      background: #ff7f11;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 14px 24px;
+      font-size: 1.3rem;
+      font-weight: bold;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .back-button:hover {
+      background: #ff5500;
+    }
+
+    .menu-toggle {
+      position: absolute;
+      right: 20px;
+      top: 20px;
+      background: transparent;
+      border: 1px solid #fff;
+      color: #fff;
+      border-radius: 8px;
+      padding: 8px 12px;
+      cursor: pointer;
+      font-size: 18px;
+    }
+
+    .header-content {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      margin-top: 60px;
+      flex-wrap: wrap;
+      text-align: center;
+    }
+
+    .header-text h1 { font-size: 1.8rem; }
+    .header-text p { color: #ddd; margin-top: 6px; }
+
+    .header-image img {
+      width: 200px;
+      height: 200px;
+      border-radius: 60%;
+      border: 4px solid #fff;
+      object-fit: cover;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 24px auto;
+      background: rgba(255,255,255,0.9);
+      padding: 24px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    section h2 { text-align: center; margin-bottom: 12px; }
+
+    .skills ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      list-style: none;
+      justify-content: center;
+    }
+    .skills li {
+      background: #000;
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 8px;
+    }
+
+    .quote blockquote {
+      text-align: center;
+      font-style: italic;
+      font-size: 1.2rem;
+    }
+
+    .contact {
+      text-align: center;
+    }
+    .contact a {
+      display: inline-block;
+      margin: 6px 10px;
+      text-decoration: none;
+      color: #000;
+      font-weight: bold;
+    }
+    .contact a i { margin-right: 6px; }
+    .contact a:hover { opacity: 0.8; }
+
+    footer {
+      text-align: center;
+      padding: 18px;
+      background: #111;
+      color: #fff;
+      margin-top: 28px;
+    }
+
+    @media (max-width: 600px) {
+      .header-image img { width: 120px; height: 120px; }
+      .header-text h1 { font-size: 1.5rem; }
+      .back-button { padding: 10px 16px; font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header" id="home">
+    <a href="main.html" class="back-button">← Back to Main</a>
+    <button class="menu-toggle"><i class="fa-solid fa-bars"></i></button>
+
+    <div class="header-content">
+      <div class="header-text">
+        <h1>Raymart S. Acosta</h1>
+        <p>BSIT &amp; 3rd Year</p>
+      </div>
+      <div class="header-image">
+        <img src="ako.jpg" alt="Profile Picture"/>
+      </div>
+    </div>
+  </header>
+
+  <section class="bio" id="about">
+    <h2>About Me</h2>
+    <p>I’m Raymart S. Acosta, a 3rd year BSIT student. I enjoy exploring computers and technology, learning new tools, and improving my skills.
+       I’m also interested in web development and how technology shapes the future. In my free time, I like gaming and discovering creative ways to use technology.
+      I’m always curious to try new things and grow my knowledge step by step.</p>
+    <p><strong>Goal after graduation:</strong> To find a role where I can keep growing. If given the chance, I’d be grateful to work in a IT industry or any field where I can contribute and improve.</p>
+  </section>
+
+  <section class="skills" id="skills">
+    <h2>Technical Skills</h2>
+    <ul>
+      <li>HTML (basic)</li>
+      <li>CSS (basic)</li>
+      <li>C# (basic)</li>
+      <li>Java (basic)</li>
+      <li>Basic Computer Troubleshooting</li>
+    </ul>
+  </section>
+
+  <section class="quote">
+    <h2>Favorite Quote</h2>
+    <blockquote>“Each fail is a step toward success—find and use every way to move forward.”</blockquote>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact</h2>
+    <a href="https://www.facebook.com/reymart.s.acosta" target="_blank"><i class="fa-brands fa-facebook"></i> Facebook</a>
+    <a href="https://www.instagram.com/acosta_reymart/" target="_blank"><i class="fa-brands fa-linkedin"></i> Instagram</a>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=araymart73@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Acosta, Raymart</p>
+  </footer>
+
+</body>
+</html>

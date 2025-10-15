@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <a href="main.html" class="back-btn">⬅ Back to Main</a>
+
+  <h1>Click Button</h1>
+  <button id="myButton">Pislita</button>
+  <p id="output">I am a cat</p>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      background: black;
+      color: white;
+    }
+
+    /* Back Button */
+    .back-btn {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background-color: #333;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .back-btn:hover {
+      background-color: aquamarine;
+      color: black;
+    }
+
+    button {
+      text-align: center;
+      padding: 10px 20px;
+      font-size: 15px;
+      cursor: pointer;
+      margin-top: 20px;
+      border: none;
+      border-radius: 50px;
+      background: black;
+      color: white;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    button:hover {
+      color: blue;
+      background-color: aquamarine;
+    }
+
+    body.Click {
+      background: white;
+      color: black;
+      border-radius: 50%;
+    }
+  </style>
+
+  <script>
+    function Click() {
+      document.body.classList.toggle('Click');
+
+      let output = document.getElementById("output");
+      if (output.textContent === "I am meow meow cat") {
+        output.textContent = "Let's learn Javascript together";
+      } else {
+        output.textContent = "meow meow";
+      }
+    }
+
+    document.getElementById("myButton").addEventListener("click", Click);
+  </script>
+</body>
+</html>
